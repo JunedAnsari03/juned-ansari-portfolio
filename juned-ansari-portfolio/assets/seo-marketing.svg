@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs>
+    <radialGradient id="seoBg" cx="25%" cy="20%" r="70%">
+      <stop offset="0%" stop-color="#059669" stop-opacity="0.32"/>
+      <stop offset="55%" stop-color="#091326" stop-opacity="0.94"/>
+      <stop offset="100%" stop-color="#040812"/>
+    </radialGradient>
+    <radialGradient id="seoCyan" cx="82%" cy="80%" r="55%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#040812" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="curveFill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="curveLine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#34D399"/>
+    </linearGradient>
+    <filter id="sh2" x="-15%" y="-15%" width="130%" height="135%">
+      <feDropShadow dx="0" dy="20" stdDeviation="18" flood-color="#000000" flood-opacity="0.6"/>
+    </filter>
+  </defs>
+
+  <rect width="800" height="500" fill="url(#seoBg)"/>
+  <rect width="800" height="500" fill="url(#seoCyan)"/>
+  <g stroke="rgba(148,197,255,0.055)" stroke-width="1">
+    <path d="M0 100H800M0 200H800M0 300H800M0 400H800"/>
+    <path d="M160 0V500M320 0V500M480 0V500M640 0V500"/>
+  </g>
+
+  <!-- Dashboard Panel -->
+  <g filter="url(#sh2)">
+    <rect x="78" y="64" width="644" height="372" rx="22" fill="#0B1426" stroke="rgba(16,185,129,0.28)" stroke-width="1.5"/>
+
+    <!-- Top header -->
+    <text x="112" y="108" fill="#34D399" font-family="monospace" font-size="10.5" letter-spacing="1.4">SEO &amp; DIGITAL GROWTH SUITE</text>
+    <text x="112" y="136" fill="#F8FAFC" font-family="sans-serif" font-weight="800" font-size="22">Search Visibility &amp; Funnel Overview</text>
+    <rect x="594" y="102" width="94" height="28" rx="14" fill="rgba(16,185,129,0.16)" stroke="rgba(16,185,129,0.4)"/>
+    <circle cx="614" cy="116" r="4" fill="#10B981"/>
+    <text x="646" y="120" text-anchor="middle" fill="#6EE7B7" font-family="monospace" font-size="10" font-weight="700">GA4 READY</text>
+
+    <!-- 3 KPI Mini Cards -->
+    <rect x="112" y="158" width="176" height="68" rx="14" fill="#101D36" stroke="rgba(148,197,255,0.12)"/>
+    <text x="130" y="182" fill="#94A3B8" font-family="monospace" font-size="9">ON-PAGE SEO</text>
+    <text x="130" y="210" fill="#F8FAFC" font-family="sans-serif" font-weight="800" font-size="19">Optimized</text>
+
+    <rect x="306" y="158" width="176" height="68" rx="14" fill="#101D36" stroke="rgba(148,197,255,0.12)"/>
+    <text x="324" y="182" fill="#94A3B8" font-family="monospace" font-size="9">SITE SPEED</text>
+    <text x="324" y="210" fill="#38BDF8" font-family="sans-serif" font-weight="800" font-size="19">Fast Load</text>
+
+    <rect x="500" y="158" width="188" height="68" rx="14" fill="#101D36" stroke="rgba(16,185,129,0.28)"/>
+    <text x="518" y="182" fill="#94A3B8" font-family="monospace" font-size="9">CONVERSION FOCUS</text>
+    <text x="518" y="210" fill="#34D399" font-family="sans-serif" font-weight="800" font-size="19">Lead Funnel</text>
+
+    <!-- Growth Chart Area -->
+    <rect x="112" y="246" width="370" height="158" rx="16" fill="#0F1B33" stroke="rgba(148,197,255,0.14)"/>
+    <text x="132" y="272" fill="#94A3B8" font-family="monospace" font-size="9.5">ORGANIC GROWTH TREND</text>
+    <g stroke="rgba(148,197,255,0.08)" stroke-width="1">
+      <path d="M132 304H462M132 336H462M132 368H462"/>
+    </g>
+    <path d="M134 374 C180 370 210 344 252 338 C298 332 328 302 374 294 C412 288 434 274 460 268 L460 386 L134 386 Z" fill="url(#curveFill)"/>
+    <path d="M134 374 C180 370 210 344 252 338 C298 332 328 302 374 294 C412 288 434 274 460 268" fill="none" stroke="url(#curveLine)" stroke-width="3.5" stroke-linecap="round"/>
+    <circle cx="460" cy="268" r="6" fill="#FFFFFF" stroke="#10B981" stroke-width="3"/>
+    <circle cx="252" cy="338" r="4.5" fill="#38BDF8"/>
+    <circle cx="374" cy="294" r="4.5" fill="#34D399"/>
+
+    <!-- Right Channel Breakdown -->
+    <rect x="500" y="246" width="188" height="158" rx="16" fill="#0F1B33" stroke="rgba(148,197,255,0.14)"/>
+    <text x="518" y="272" fill="#94A3B8" font-family="monospace" font-size="9.5">CHANNEL MIX</text>
+
+    <text x="518" y="300" fill="#E2E8F0" font-family="sans-serif" font-size="11" font-weight="600">Search SEO</text>
+    <rect x="518" y="308" width="150" height="8" rx="4" fill="#1E293B"/>
+    <rect x="518" y="308" width="128" height="8" rx="4" fill="#10B981"/>
+
+    <text x="518" y="338" fill="#E2E8F0" font-family="sans-serif" font-size="11" font-weight="600">Social Campaigns</text>
+    <rect x="518" y="346" width="150" height="8" rx="4" fill="#1E293B"/>
+    <rect x="518" y="346" width="104" height="8" rx="4" fill="#38BDF8"/>
+
+    <text x="518" y="376" fill="#E2E8F0" font-family="sans-serif" font-size="11" font-weight="600">Content Funnel</text>
+    <rect x="518" y="384" width="150" height="8" rx="4" fill="#1E293B"/>
+    <rect x="518" y="384" width="88" height="8" rx="4" fill="#818CF8"/>
+  </g>
+</svg>
