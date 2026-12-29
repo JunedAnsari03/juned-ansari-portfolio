@@ -1,0 +1,1377 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="description" content="Juned Ansari — Freelance UI/UX Design, Web & App Development, SEO Optimization, Digital Marketing & Graphics Design. Open to freelance projects." />
+  <meta name="author" content="Juned Ansari" />
+  <meta name="theme-color" content="#04060C" />
+  <title>Juned Ansari — UI/UX, Web &amp; App Dev, SEO, Marketing &amp; Graphics</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#work">Skip to projects</a>
+
+  <!-- Top Neon Scroll Progress Beam -->
+  <div class="scroll-beam" id="scrollBeam" aria-hidden="true"></div>
+
+  <!-- Ambient Mouse Spotlight Aura (Desktop) -->
+  <div class="cursor-aura" id="cursorAura" aria-hidden="true"></div>
+  <div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
+
+  <!-- Deep Space Ambient Glow Orbs -->
+  <div class="nebula" aria-hidden="true">
+    <span class="orb orb--1"></span>
+    <span class="orb orb--2"></span>
+    <span class="orb orb--3"></span>
+    <div class="grid-floor"></div>
+  </div>
+
+  <!-- ==================== FLOATING GLASS HEADER ==================== -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#hero" class="brand">
+        <span class="brand-ring">
+          <img src="assets/juned-profile.jpg" alt="Juned Ansari" />
+        </span>
+        <span class="brand-label">
+          <strong>JUNED</strong>
+          <small class="mono">.DESIGN</small>
+        </span>
+      </a>
+
+      <nav class="nav-pill" aria-label="Primary navigation">
+        <a href="#hero" class="nav-link is-active">Home</a>
+        <a href="#work" class="nav-link">Projects</a>
+        <a href="#services" class="nav-link">Services</a>
+        <a href="#process" class="nav-link">Process</a>
+        <a href="#experience" class="nav-link">Experience</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-right">
+        <a href="#contact" class="btn-glow btn-glow--sm shimmer">
+          <span class="dot-live"></span>
+          Hire Me
+        </a>
+        <button type="button" class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Full-Screen Mobile Glass Drawer -->
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <div class="mm-backdrop" data-close-menu></div>
+    <div class="mm-panel" role="dialog" aria-modal="true" aria-label="Mobile menu">
+      <div class="mm-top">
+        <span class="mono mm-label">NAVIGATION</span>
+        <button type="button" class="mm-close" data-close-menu aria-label="Close menu">✕</button>
+      </div>
+      <nav class="mm-links">
+        <a href="#hero" data-close-menu><span class="mono">01</span> Home</a>
+        <a href="#work" data-close-menu><span class="mono">02</span> Projects</a>
+        <a href="#services" data-close-menu><span class="mono">03</span> Services</a>
+        <a href="#process" data-close-menu><span class="mono">04</span> Process</a>
+        <a href="#experience" data-close-menu><span class="mono">05</span> Experience</a>
+        <a href="#skills" data-close-menu><span class="mono">06</span> Skills &amp; Tools</a>
+        <a href="#contact" data-close-menu><span class="mono">07</span> Contact</a>
+      </nav>
+      <div class="mm-foot mono">
+        <a href="https://wa.me/916209898026?text=Hi%20Juned%2C%20I%20saw%20your%20portfolio%20and%20want%20to%20discuss%20a%20project." target="_blank" rel="noopener noreferrer" class="emerald-txt">Chat on WhatsApp ↗</a>
+        <a href="mailto:ja651961@gmail.com">ja651961@gmail.com</a>
+        <a href="tel:+916206285371">Call Directly ↗</a>
+      </div>
+    </div>
+  </div>
+
+  <main>
+    <!-- ==================== FULL-SCREEN DRAMATIC HERO ==================== -->
+    <section class="hero" id="hero">
+      <!-- Live Interactive Star/Node Constellation Canvas -->
+      <canvas id="heroCanvas" class="hero-canvas" aria-hidden="true"></canvas>
+
+      <!-- Giant Subtle Watermark Depth Layer -->
+      <div class="hero-watermark" aria-hidden="true">DESIGNER</div>
+
+      <div class="container hero-inner">
+        <!-- Centered / Asymmetric Luxury Showcase -->
+        <div class="hero-content">
+          <div class="status-badge hero-anim" style="--d: 0.05s">
+            <span class="dot-live"></span>
+            <span class="mono">OPEN TO FREELANCING · ACCEPTING NEW CLIENTS</span>
+          </div>
+
+          <p class="hero-role hero-anim" style="--d: 0.14s">
+            UI/UX Design <span class="sep">✦</span> Web &amp; App Dev <span class="sep">✦</span> SEO <span class="sep">✦</span> Digital Marketing <span class="sep">✦</span> Graphics
+          </p>
+
+          <h1 class="hero-name">
+            <span class="clip"><span class="rise shimmer-text" style="--d: 0.2s">JUNED</span></span>
+            <span class="clip"><span class="rise hero-last" style="--d: 0.34s"><em>Ansari</em></span></span>
+          </h1>
+
+          <p class="hero-desc hero-anim" style="--d: 0.48s">
+            Helping startups &amp; businesses grow with high-converting UI/UX Design, Web &amp; App Development, SEO, Digital Marketing, and Graphics Design — ready for your next freelance project.
+          </p>
+
+          <div class="hero-actions hero-anim" style="--d: 0.58s">
+            <a href="#contact" class="btn-glow shimmer magnetic">
+              Hire Me for Freelance
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"></path></svg>
+            </a>
+            <a href="#services" class="btn-glass magnetic">
+              Explore Services
+            </a>
+            <button type="button" class="btn-glass magnetic" data-copy="ja651961@gmail.com" data-msg="Email copied!">
+              <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
+              Copy Email
+            </button>
+          </div>
+        </div>
+
+        <!-- Dramatic 3D Glowing Portrait Showcase -->
+        <div class="hero-visual hero-anim" style="--d: 0.28s">
+          <div class="portrait-stage" id="portrait3D">
+            <!-- Spinning Electric Conic Halo -->
+            <div class="halo-ring" aria-hidden="true"></div>
+            <div class="halo-glow" aria-hidden="true"></div>
+
+            <!-- 3D Glass Portrait Card -->
+            <div class="portrait-card">
+              <img src="assets/juned-profile.jpg" alt="Juned Ansari — UI/UX & Product Designer" />
+              <div class="portrait-sheen" aria-hidden="true"></div>
+              <div class="portrait-caption">
+                <div>
+                  <span class="mono pc-role" id="roleTicker">UI/UX DESIGNER</span>
+                  <strong>Juned Ansari</strong>
+                </div>
+                <span class="pc-verified" title="Google UX Certified">✓</span>
+              </div>
+            </div>
+
+            <!-- Orbiting 3D Floating Metric Glass Badges -->
+            <div class="orbit-chip orbit-chip--1" style="--z: 50px">
+              <strong class="grad-txt" data-count="20" data-suffix="+">20+</strong>
+              <span class="mono">Client Projects</span>
+            </div>
+            <div class="orbit-chip orbit-chip--2" style="--z: 65px">
+              <strong class="emerald-txt" data-count="95" data-suffix="%">95%</strong>
+              <span class="mono">Client CSAT</span>
+            </div>
+            <div class="orbit-chip orbit-chip--3" style="--z: 55px">
+              <span class="mono cert-mini">● OPEN TO FREELANCE</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Subtle Scroll Cue -->
+      <a href="#metrics" class="scroll-cue mono" aria-label="Scroll down">
+        <span class="mouse-icon"><i></i></span>
+        <span>SCROLL</span>
+      </a>
+    </section>
+
+    <!-- ==================== DUAL COUNTER-SCROLLING GLOW MARQUEE ==================== -->
+    <div class="marquee-wrap" aria-hidden="true">
+      <div class="marquee-row marquee-row--left">
+        <div class="marquee-track">
+          <span>UI/UX DESIGN</span><b>◆</b>
+          <span class="hollow">WEB DEVELOPMENT</span><b>◆</b>
+          <span>APP DEVELOPMENT</span><b>◆</b>
+          <span class="hollow">SEO OPTIMIZATION</span><b>◆</b>
+          <span>DIGITAL MARKETING</span><b>◆</b>
+          <span class="hollow">GRAPHICS DESIGN</span><b>◆</b>
+          <span>UI/UX DESIGN</span><b>◆</b>
+          <span class="hollow">WEB DEVELOPMENT</span><b>◆</b>
+          <span>APP DEVELOPMENT</span><b>◆</b>
+          <span class="hollow">SEO OPTIMIZATION</span><b>◆</b>
+          <span>DIGITAL MARKETING</span><b>◆</b>
+          <span class="hollow">GRAPHICS DESIGN</span><b>◆</b>
+        </div>
+      </div>
+      <div class="marquee-row marquee-row--right">
+        <div class="marquee-track">
+          <span class="hollow">FIGMA</span><b>✦</b>
+          <span>HTML / CSS / JS</span><b>✦</b>
+          <span class="hollow">GOOGLE ANALYTICS</span><b>✦</b>
+          <span>SEARCH CONSOLE</span><b>✦</b>
+          <span class="hollow">ILLUSTRATOR</span><b>✦</b>
+          <span>PHOTOSHOP &amp; CANVA</span><b>✦</b>
+          <span class="hollow">FIGMA</span><b>✦</b>
+          <span>HTML / CSS / JS</span><b>✦</b>
+          <span class="hollow">GOOGLE ANALYTICS</span><b>✦</b>
+          <span>SEARCH CONSOLE</span><b>✦</b>
+          <span class="hollow">ILLUSTRATOR</span><b>✦</b>
+          <span>PHOTOSHOP &amp; CANVA</span><b>✦</b>
+        </div>
+      </div>
+    </div>
+
+    <!-- ==================== 3D SPOTLIGHT IMPACT METRICS ==================== -->
+    <section class="section" id="metrics">
+      <div class="container">
+        <div class="metrics-grid">
+          <div class="glass-card metric-tile tilt-card reveal">
+            <div class="card-spotlight" aria-hidden="true"></div>
+            <span class="mono m-idx">01</span>
+            <div class="m-num grad-txt" data-count="20" data-suffix="+">20+</div>
+            <h3>Client Projects</h3>
+            <p>UI/UX, web, app, SEO &amp; graphics projects delivered</p>
+          </div>
+          <div class="glass-card metric-tile tilt-card reveal" style="--delay: 80ms">
+            <div class="card-spotlight" aria-hidden="true"></div>
+            <span class="mono m-idx">02</span>
+            <div class="m-num grad-txt" data-count="95" data-suffix="%">95%</div>
+            <h3>Client Satisfaction</h3>
+            <p>Research-backed, user-validated design decisions</p>
+          </div>
+          <div class="glass-card metric-tile tilt-card reveal" style="--delay: 160ms">
+            <div class="card-spotlight" aria-hidden="true"></div>
+            <span class="mono m-idx">03</span>
+            <div class="m-num grad-txt" data-count="30" data-prefix="−" data-suffix="%">−30%</div>
+            <h3>Faster Dev Time</h3>
+            <p>Scalable prototypes &amp; clean component handoff</p>
+          </div>
+          <div class="glass-card metric-tile tilt-card reveal" style="--delay: 240ms">
+            <div class="card-spotlight" aria-hidden="true"></div>
+            <span class="mono m-idx">04</span>
+            <div class="m-num emerald-txt" data-count="92" data-suffix="%">92%</div>
+            <h3>Task Completion</h3>
+            <p>Lifted from 65% across 5 usability test rounds</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== FEATURED 3D CASE STUDIES ==================== -->
+    <section class="section" id="work">
+      <div class="container">
+        <div class="sec-head reveal">
+          <div>
+            <span class="kicker mono">// SELECTED PROJECTS</span>
+            <h2 class="sec-title">Featured <span class="grad-txt">Case Studies</span></h2>
+          </div>
+          <div class="filter-pills" role="tablist" aria-label="Filter projects">
+            <button type="button" class="f-pill is-active" data-filter="all" role="tab" aria-selected="true">All (06)</button>
+            <button type="button" class="f-pill" data-filter="uiux" role="tab" aria-selected="false">UI/UX</button>
+            <button type="button" class="f-pill" data-filter="dev" role="tab" aria-selected="false">Web &amp; App</button>
+            <button type="button" class="f-pill" data-filter="marketing" role="tab" aria-selected="false">SEO &amp; Marketing</button>
+            <button type="button" class="f-pill" data-filter="graphics" role="tab" aria-selected="false">Graphics</button>
+          </div>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 1 (Featured Wide) -->
+          <article class="glass-card proj-card proj-card--wide tilt-card reveal" data-cat="uiux dev" data-open-case="food-delivery" tabindex="0" role="button" aria-label="Open Food Delivery App UI case study">
+            <div class="card-spotlight" aria-hidden="true"></div>
+            <div class="proj-media">
+              <img src="assets/food-delivery-ui.jpg" alt="Food Delivery App UI — discovery, dish detail, and live tracking screens" loading="lazy" />
+              <div class="proj-badges mono">
+                <span>2025</span>
+                <span class="badge-emerald">65% → 92% LIFT</span>
+              </div>
+            </div>
+            <div class="proj-body">
+              <div class="proj-top mono">
+                <span class="accent-txt">PROJECT 01</span>
+                <span>Figma · Research · Usability Testing</span>
+              </div>
+              <h3>Food Delivery App UI</h3>
+              <p>Complete end-to-end mobile app experience spanning onboarding, browsing, ordering, and live tracking. Tested across 5 usability rounds with 20+ users and scaled into a modular system over 30+ screens.</p>
+              <div class="proj-foot">
+                <div class="tags-mini mono">
+                  <span>30+ Screens</span>
+                  <span>20+ Users</span>
+                </div>
+                <span class="view-link">View Case Study <i>↗</i></span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="glass-card proj-card tilt-card reveal" data-cat="uiux dev" data-open-case="ecommerce" tabindex="0" role="button" aria-label="Open Ecommerce Website Redesign case study" style="--delay: 80ms">
+            <div class="card-spotlight" aria-hidden="true"></div>
+            <div class="proj-media">
+              <img src="assets/ecommerce-redesign.jpg" alt="Ecommerce Website Redesign desktop and mobile checkout mockup" loading="lazy" />
+              <div class="proj-badges mono">
+                <span>2025</span>
+                <span class="badge-blue">50+ UI ELEMENTS</span>
+              </div>
+            </div>
+            <div class="proj-body">
+              <div class="proj-top mono">
+                <span class="accent-txt">PROJECT 02</span>
+                <span>Figma · Adobe XD</span>
+              </div>
+              <h3>Ecommerce Website Redesign</h3>
+              <p>Homepage and checkout flow overhaul built for product discoverability &amp; conversions — informed by Google Analytics insights, heuristic audit, and mobile-first responsive grids.</p>
+              <div class="proj-foot">
+                <div class="tags-mini mono">
+                  <span>Mobile-First</span>
+                  <span>GA Audit</span>
+                </div>
+                <span class="view-link">View Case Study <i>↗</i></span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="glass-card proj-card tilt-card reveal" data-cat="uiux dev marketing" data-open-case="portfolio" tabindex="0" role="button" aria-label="Open Portfolio Website UI/UX case study" style="--delay: 140ms">
+            <div class="card-spotlight" aria-hidden="true"></div>
+            <div class="proj-media">
+              <img src="assets/portfolio-ui.jpg" alt="Portfolio Website UI/UX and minimal design system showcase" loading="lazy" />
+              <div class="proj-badges mono">
+                <span>2025</span>
+                <span class="badge-blue">DESIGN SYSTEM</span>
+              </div>
+            </div>
+            <div class="proj-body">
+              <div class="proj-top mono">
+                <span class="accent-txt">PROJECT 03</span>
+                <span>Figma · Responsive Design</span>
+              </div>
+              <h3>Portfolio Website UI/UX</h3>
+              <p>Minimal, responsive portfolio engineered with consistent typography, curated color tokens, SEO-friendly architecture, intuitive navigation, and fast load performance.</p>
+              <div class="proj-foot">
+                <div class="tags-mini mono">
+                  <span>SEO-Ready</span>
+                  <span>Tokens</span>
+                </div>
+                <span class="view-link">View Case Study <i>↗</i></span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Replace the sample titles/details below with your specific client project names & live links -->
+          <!-- Project 4: Web & App Development -->
+          <article class="glass-card proj-card tilt-card reveal" data-cat="dev uiux" data-open-case="webapp-build" tabindex="0" role="button" aria-label="Open Business Web and Mobile App case study" style="--delay: 180ms">
+            <div class="card-spotlight" aria-hidden="true"></div>
+            <div class="proj-media">
+              <img src="assets/web-app-dev.svg" alt="Business Website and Mobile App Development dark UI showcase" loading="lazy" />
+              <div class="proj-badges mono">
+                <span>SERVICE SHOWCASE</span>
+                <span class="badge-blue">WEB &amp; APP DEV</span>
+              </div>
+            </div>
+            <div class="proj-body">
+              <div class="proj-top mono">
+                <span class="accent-txt">PROJECT 04</span>
+                <span>HTML · CSS · JS · Responsive</span>
+              </div>
+              <h3>Business Web &amp; App Build</h3>
+              <p>Complete responsive business website paired with a sleek mobile booking app interface — built mobile-first for fast performance across desktop, tablet, and phone.</p>
+              <div class="proj-foot">
+                <div class="tags-mini mono">
+                  <span>Responsive</span>
+                  <span>Mobile App</span>
+                </div>
+                <span class="view-link">View Case Study <i>↗</i></span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 5: SEO & Digital Marketing -->
+          <article class="glass-card proj-card tilt-card reveal" data-cat="marketing" data-open-case="seo-growth" tabindex="0" role="button" aria-label="Open SEO and Digital Growth case study" style="--delay: 220ms">
+            <div class="card-spotlight" aria-hidden="true"></div>
+            <div class="proj-media">
+              <img src="assets/seo-marketing.svg" alt="SEO Optimization and Digital Marketing Analytics dashboard showcase" loading="lazy" />
+              <div class="proj-badges mono">
+                <span>SERVICE SHOWCASE</span>
+                <span class="badge-emerald">SEO &amp; GROWTH</span>
+              </div>
+            </div>
+            <div class="proj-body">
+              <div class="proj-top mono">
+                <span class="accent-txt">PROJECT 05</span>
+                <span>SEO · Google Analytics · CRO</span>
+              </div>
+              <h3>SEO &amp; Digital Growth Funnel</h3>
+              <p>Full on-page SEO restructuring, fast-load site architecture, Google Analytics &amp; Search Console tracking, paired with content strategy to turn search traffic into client leads.</p>
+              <div class="proj-foot">
+                <div class="tags-mini mono">
+                  <span>On-Page SEO</span>
+                  <span>Lead Funnel</span>
+                </div>
+                <span class="view-link">View Case Study <i>↗</i></span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 6: Graphics Design & Branding -->
+          <article class="glass-card proj-card proj-card--wide tilt-card reveal" data-cat="graphics marketing" data-open-case="graphics-kit" tabindex="0" role="button" aria-label="Open Brand Identity and Social Graphics case study" style="--delay: 260ms">
+            <div class="card-spotlight" aria-hidden="true"></div>
+            <div class="proj-media">
+              <img src="assets/graphics-branding.svg" alt="Brand Identity, Posters, and Social Media Graphics showcase" loading="lazy" />
+              <div class="proj-badges mono">
+                <span>SERVICE SHOWCASE</span>
+                <span class="badge-blue">GRAPHICS &amp; BRANDING</span>
+              </div>
+            </div>
+            <div class="proj-body">
+              <div class="proj-top mono">
+                <span class="accent-txt">PROJECT 06</span>
+                <span>Illustrator · Photoshop · Canva</span>
+              </div>
+              <h3>Brand Visuals &amp; Social Graphics Kit</h3>
+              <p>Cohesive visual identity kit featuring social media creatives, promotional posters, campaign ad banners, custom brand mark, typography hierarchy, and color token guidelines for consistent client marketing.</p>
+              <div class="proj-foot">
+                <div class="tags-mini mono">
+                  <span>Social Creatives</span>
+                  <span>Brand Mark</span>
+                  <span>Posters</span>
+                </div>
+                <span class="view-link">View Case Study <i>↗</i></span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SERVICES ==================== -->
+    <section class="section" id="services">
+      <div class="container">
+        <div class="sec-head reveal">
+          <div>
+            <span class="kicker mono">// FREELANCE &amp; CLIENT SERVICES</span>
+            <h2 class="sec-title">Services I <span class="grad-txt">Deliver</span></h2>
+          </div>
+          <p class="sec-sub">One-stop digital partner for design, development, search visibility, marketing, and brand visuals.</p>
+        </div>
+
+        <div class="services-grid">
+          <!-- Service 01: UI/UX Design -->
+          <article class="glass-card srv-card tilt-card reveal">
+            <div class="card-spotlight" aria-hidden="true"></div>
+            <div class="srv-head">
+              <span class="srv-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 2 7l10 5 10-5-10-5z"></path><path d="m2 17 10 5 10-5"></path><path d="m2 12 10 5 10-5"></path></svg>
+              </span>
+              <span class="mono srv-num">01</span>
+            </div>
+            <h3>UI/UX Design</h3>
+            <p>User research, wireframing, interactive prototyping, usability testing, and scalable Figma design systems that boost conversions &amp; satisfaction.</p>
+            <div class="srv-tags mono">
+              <span>Figma</span>
+              <span>Prototyping</span>
+              <span>Usability Testing</span>
+            </div>
+            <button type="button" class="srv-cta" data-request-service="UI/UX Design" data-service-name="UI/UX Design">
+              Book This Service <i>↗</i>
+            </button>
+          </article>
+
+          <!-- Service 02: Web & App Development & Design -->
+          <article class="glass-card srv-card tilt-card reveal" style="--delay: 70ms">
+            <div class="card-spotlight" aria-hidden="true"></div>
+            <div class="srv-head">
+              <span class="srv-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
+              </span>
+              <span class="mono srv-num">02</span>
+            </div>
+            <h3>Web &amp; App Development &amp; Design</h3>
+            <p>End-to-end responsive websites and mobile app design &amp; development — fast, modern, mobile-first builds tailored for desktop and phones.</p>
+            <div class="srv-tags mono">
+              <span>Websites</span>
+              <span>Mobile Apps</span>
+              <span>Responsive</span>
+            </div>
+            <button type="button" class="srv-cta" data-request-service="Web & App Dev" data-service-name="Web & App Development & Design">
+              Book This Service <i>↗</i>
+            </button>
+          </article>
+
+          <!-- Service 03: SEO -->
+          <article class="glass-card srv-card tilt-card reveal" style="--delay: 140ms">
+            <div class="card-spotlight" aria-hidden="true"></div>
+            <div class="srv-head">
+              <span class="srv-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"></circle><path d="m21 21-4.3-4.3"></path><path d="M11 8v6M8 11h6"></path></svg>
+              </span>
+              <span class="mono srv-num">03</span>
+            </div>
+            <h3>SEO Optimization</h3>
+            <p>SEO-friendly site architecture, on-page optimization, speed improvements, and Google Analytics tracking to rank higher organically.</p>
+            <div class="srv-tags mono">
+              <span>On-Page SEO</span>
+              <span>Site Speed</span>
+              <span>Analytics</span>
+            </div>
+            <button type="button" class="srv-cta" data-request-service="SEO" data-service-name="SEO Optimization">
+              Book This Service <i>↗</i>
+            </button>
+          </article>
+
+          <!-- Service 04: Digital Marketing -->
+          <article class="glass-card srv-card tilt-card reveal" style="--delay: 210ms">
+            <div class="card-spotlight" aria-hidden="true"></div>
+            <div class="srv-head">
+              <span class="srv-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"></polyline><polyline points="17 6 23 6 23 12"></polyline></svg>
+              </span>
+              <span class="mono srv-num">04</span>
+            </div>
+            <h3>Digital Marketing</h3>
+            <p>Data-backed content strategy, social media growth campaigns, conversion optimization, and audience insights to bring real clients &amp; leads.</p>
+            <div class="srv-tags mono">
+              <span>Lead Growth</span>
+              <span>Content Strategy</span>
+              <span>CRO</span>
+            </div>
+            <button type="button" class="srv-cta" data-request-service="Digital Marketing" data-service-name="Digital Marketing">
+              Book This Service <i>↗</i>
+            </button>
+          </article>
+
+          <!-- Service 05: Graphics Design -->
+          <article class="glass-card srv-card tilt-card reveal" style="--delay: 280ms">
+            <div class="card-spotlight" aria-hidden="true"></div>
+            <div class="srv-head">
+              <span class="srv-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19l7-7 3 3-7 7-3-3z"></path><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"></path><path d="M2 2l7.586 7.586"></path><circle cx="11" cy="11" r="2"></circle></svg>
+              </span>
+              <span class="mono srv-num">05</span>
+            </div>
+            <h3>Graphics Design</h3>
+            <p>Eye-catching social media creatives, banners, brand visuals, and marketing graphics crafted in Photoshop, Illustrator &amp; Canva.</p>
+            <div class="srv-tags mono">
+              <span>Social Media</span>
+              <span>Illustrator</span>
+              <span>Photoshop</span>
+            </div>
+            <button type="button" class="srv-cta" data-request-service="Graphics Design" data-service-name="Graphics Design">
+              Book This Service <i>↗</i>
+            </button>
+          </article>
+
+          <!-- Service 06: Design Systems & Redesigns -->
+          <article class="glass-card srv-card tilt-card reveal" style="--delay: 350ms">
+            <div class="card-spotlight" aria-hidden="true"></div>
+            <div class="srv-head">
+              <span class="srv-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"></rect><rect x="14" y="3" width="7" height="7" rx="1.5"></rect><rect x="14" y="14" width="7" height="7" rx="1.5"></rect><rect x="3" y="14" width="7" height="7" rx="1.5"></rect></svg>
+              </span>
+              <span class="mono srv-num">06</span>
+            </div>
+            <h3>Design Systems &amp; Redesigns</h3>
+            <p>Complete website/app redesigns and modular component libraries (50+ reusable UI elements) that slash development time by up to 30%.</p>
+            <div class="srv-tags mono">
+              <span>UI Kits</span>
+              <span>WCAG AA</span>
+              <span>Fast Handoff</span>
+            </div>
+            <button type="button" class="srv-cta" data-request-service="UI/UX Design" data-service-name="Design Systems & Redesigns">
+              Book This Service <i>↗</i>
+            </button>
+          </article>
+        </div>
+
+        <!-- HIGH-CONVERTING "OPEN TO FREELANCING" CLIENT BANNER -->
+        <div class="freelance-banner reveal">
+          <div class="fb-glow" aria-hidden="true"></div>
+          <div class="fb-left">
+            <span class="fb-pill mono">
+              <span class="dot-live"></span>
+              OPEN TO FREELANCING · ACCEPTING PROJECTS NOW
+            </span>
+            <h3>Need a reliable partner to design, build &amp; grow your product?</h3>
+            <p>Direct communication · Fast turnaround · Clean responsive delivery · Flexible project or monthly retainer options.</p>
+            <div class="fb-points mono">
+              <span>✓ 20+ Client Projects</span>
+              <span>✓ Fixed Price or Hourly</span>
+              <span>✓ 24h Response Time</span>
+            </div>
+          </div>
+          <div class="fb-actions">
+            <a href="https://wa.me/916209898026?text=Hi%20Juned%2C%20I%20want%20to%20hire%20you%20for%20a%20freelance%20project." target="_blank" rel="noopener noreferrer" class="btn-wa shimmer magnetic">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38c1.45.79 3.08 1.21 4.79 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.816 9.816 0 0 0 12.04 2zm0 18.17c-1.48 0-2.93-.4-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.264 8.264 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.82 2.42a8.183 8.183 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.23 8.23zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.12-.17.25-.64.81-.78.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.12-.14.17-.25.25-.41.08-.17.04-.31-.02-.43s-.56-1.34-.76-1.84c-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.23.25-.87.85-.87 2.07 0 1.22.89 2.4 1.01 2.57.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.06-.1-.23-.17-.47-.29z"/></svg>
+              Chat on WhatsApp ↗
+            </a>
+            <a href="#contact" class="btn-glass magnetic">
+              Send Project Brief
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== CLIENT TESTIMONIALS ==================== -->
+    <section class="section" id="testimonials">
+      <div class="container">
+        <div class="sec-head reveal">
+          <div>
+            <span class="kicker mono">// CLIENT FEEDBACK</span>
+            <h2 class="sec-title">Trusted by <span class="grad-txt">20+ Clients</span></h2>
+          </div>
+          <span class="test-summary mono">
+            <span class="test-stars-inline" aria-hidden="true">★★★★★</span>
+            95% Client Satisfaction
+          </span>
+        </div>
+      </div>
+
+      <!-- Infinite Seamless Circular Client Feedback Loop -->
+      <!-- Replace sample names & quotes below with your real client feedback -->
+      <div class="test-marquee" aria-label="Continuously scrolling client feedback">
+        <div class="test-track">
+          <!-- Set 1 -->
+          <article class="glass-card test-card">
+            <span class="test-quote-bg" aria-hidden="true">“</span>
+            <div class="test-author">
+              <span class="test-avatar">AK</span>
+              <div>
+                <strong>Arjun Kapoor</strong>
+                <small class="mono">Founder · Local Food Startup</small>
+              </div>
+            </div>
+            <blockquote>
+              “Super clean app UI — looks great on desktop &amp; phone, and orders feel effortless now.”
+            </blockquote>
+            <div class="test-top">
+              <span class="test-stars" aria-label="5 out of 5 stars">★★★★★</span>
+              <span class="mono test-tag">UI/UX &amp; APP</span>
+            </div>
+          </article>
+
+          <article class="glass-card test-card">
+            <span class="test-quote-bg" aria-hidden="true">“</span>
+            <div class="test-author">
+              <span class="test-avatar test-avatar--teal">PS</span>
+              <div>
+                <strong>Priya Sharma</strong>
+                <small class="mono">Co-Founder · D2C Store</small>
+              </div>
+            </div>
+            <blockquote>
+              “Fast communication, modern design, and a speedy website that ranks better on Google.”
+            </blockquote>
+            <div class="test-top">
+              <span class="test-stars" aria-label="5 out of 5 stars">★★★★★</span>
+              <span class="mono test-tag">WEB &amp; SEO</span>
+            </div>
+          </article>
+
+          <article class="glass-card test-card">
+            <span class="test-quote-bg" aria-hidden="true">“</span>
+            <div class="test-author">
+              <span class="test-avatar test-avatar--indigo">RV</span>
+              <div>
+                <strong>Rohan Verma</strong>
+                <small class="mono">Director · Service Agency</small>
+              </div>
+            </div>
+            <blockquote>
+              “Sharp brand visuals and social creatives that started bringing real client inquiries.”
+            </blockquote>
+            <div class="test-top">
+              <span class="test-stars" aria-label="5 out of 5 stars">★★★★★</span>
+              <span class="mono test-tag">MARKETING &amp; GRAPHICS</span>
+            </div>
+          </article>
+
+          <article class="glass-card test-card">
+            <span class="test-quote-bg" aria-hidden="true">“</span>
+            <div class="test-author">
+              <span class="test-avatar test-avatar--blue">NK</span>
+              <div>
+                <strong>Neha Kulkarni</strong>
+                <small class="mono">Product Lead · SaaS Team</small>
+              </div>
+            </div>
+            <blockquote>
+              “Clean Figma components and smooth dev handoff saved our team days of work.”
+            </blockquote>
+            <div class="test-top">
+              <span class="test-stars" aria-label="5 out of 5 stars">★★★★★</span>
+              <span class="mono test-tag">DESIGN SYSTEM</span>
+            </div>
+          </article>
+
+          <!-- Set 2 (duplicate for seamless infinite circular loop) -->
+          <article class="glass-card test-card" aria-hidden="true">
+            <span class="test-quote-bg" aria-hidden="true">“</span>
+            <div class="test-author">
+              <span class="test-avatar">AK</span>
+              <div>
+                <strong>Arjun Kapoor</strong>
+                <small class="mono">Founder · Local Food Startup</small>
+              </div>
+            </div>
+            <blockquote>
+              “Super clean app UI — looks great on desktop &amp; phone, and orders feel effortless now.”
+            </blockquote>
+            <div class="test-top">
+              <span class="test-stars">★★★★★</span>
+              <span class="mono test-tag">UI/UX &amp; APP</span>
+            </div>
+          </article>
+
+          <article class="glass-card test-card" aria-hidden="true">
+            <span class="test-quote-bg" aria-hidden="true">“</span>
+            <div class="test-author">
+              <span class="test-avatar test-avatar--teal">PS</span>
+              <div>
+                <strong>Priya Sharma</strong>
+                <small class="mono">Co-Founder · D2C Store</small>
+              </div>
+            </div>
+            <blockquote>
+              “Fast communication, modern design, and a speedy website that ranks better on Google.”
+            </blockquote>
+            <div class="test-top">
+              <span class="test-stars">★★★★★</span>
+              <span class="mono test-tag">WEB &amp; SEO</span>
+            </div>
+          </article>
+
+          <article class="glass-card test-card" aria-hidden="true">
+            <span class="test-quote-bg" aria-hidden="true">“</span>
+            <div class="test-author">
+              <span class="test-avatar test-avatar--indigo">RV</span>
+              <div>
+                <strong>Rohan Verma</strong>
+                <small class="mono">Director · Service Agency</small>
+              </div>
+            </div>
+            <blockquote>
+              “Sharp brand visuals and social creatives that started bringing real client inquiries.”
+            </blockquote>
+            <div class="test-top">
+              <span class="test-stars">★★★★★</span>
+              <span class="mono test-tag">MARKETING &amp; GRAPHICS</span>
+            </div>
+          </article>
+
+          <article class="glass-card test-card" aria-hidden="true">
+            <span class="test-quote-bg" aria-hidden="true">“</span>
+            <div class="test-author">
+              <span class="test-avatar test-avatar--blue">NK</span>
+              <div>
+                <strong>Neha Kulkarni</strong>
+                <small class="mono">Product Lead · SaaS Team</small>
+              </div>
+            </div>
+            <blockquote>
+              “Clean Figma components and smooth dev handoff saved our team days of work.”
+            </blockquote>
+            <div class="test-top">
+              <span class="test-stars">★★★★★</span>
+              <span class="mono test-tag">DESIGN SYSTEM</span>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <p class="test-pause-hint mono">HOVER TO PAUSE · CONTINUOUS LOOP</p>
+    </section>
+
+    <!-- ==================== INTERACTIVE 3D PROCESS ==================== -->
+    <section class="section" id="process">
+      <div class="container">
+        <div class="sec-head reveal">
+          <div>
+            <span class="kicker mono">// CLIENT WORKFLOW</span>
+            <h2 class="sec-title">How We <span class="grad-txt">Build &amp; Grow</span></h2>
+          </div>
+          <p class="sec-sub">One streamlined workflow covering UI/UX, development, SEO, marketing, and brand visuals.</p>
+        </div>
+
+        <div class="process-grid">
+          <div class="glass-card proc-card tilt-card reveal">
+            <div class="card-spotlight" aria-hidden="true"></div>
+            <span class="proc-num mono">01</span>
+            <h3>Discover &amp; Audit</h3>
+            <p>Understand your business goals, target audience, competitors, SEO gaps, and analytics data.</p>
+          </div>
+          <div class="glass-card proc-card tilt-card reveal" style="--delay: 60ms">
+            <div class="card-spotlight" aria-hidden="true"></div>
+            <span class="proc-num mono">02</span>
+            <h3>Strategy &amp; Plan</h3>
+            <p>Information architecture, user flows, content strategy, and conversion-focused marketing funnel.</p>
+          </div>
+          <div class="glass-card proc-card tilt-card reveal" style="--delay: 120ms">
+            <div class="card-spotlight" aria-hidden="true"></div>
+            <span class="proc-num mono">03</span>
+            <h3>Design &amp; Graphics</h3>
+            <p>High-fidelity UI/UX, brand graphics, social creatives, and interactive prototypes in Figma &amp; Adobe.</p>
+          </div>
+          <div class="glass-card proc-card tilt-card reveal" style="--delay: 180ms">
+            <div class="card-spotlight" aria-hidden="true"></div>
+            <span class="proc-num mono">04</span>
+            <h3>Build &amp; Optimize</h3>
+            <p>Responsive web &amp; app development, mobile-first speed optimization, and clean on-page SEO.</p>
+          </div>
+          <div class="glass-card proc-card tilt-card reveal" style="--delay: 240ms">
+            <div class="card-spotlight" aria-hidden="true"></div>
+            <span class="proc-num mono">05</span>
+            <h3>Launch &amp; Market</h3>
+            <p>Usability testing, QA launch, Google Analytics tracking, and digital marketing for client growth.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== GLOWING TIMELINE: EXPERIENCE & CREDENTIALS ==================== -->
+    <section class="section" id="experience">
+      <div class="container">
+        <div class="sec-head reveal">
+          <div>
+            <span class="kicker mono">// BACKGROUND</span>
+            <h2 class="sec-title">Experience &amp; <span class="grad-txt">Education</span></h2>
+          </div>
+        </div>
+
+        <div class="exp-wrap">
+          <div class="glow-timeline" id="glowTimeline">
+            <div class="gt-rail" aria-hidden="true">
+              <div class="gt-beam" id="gtBeam"></div>
+            </div>
+
+            <article class="gt-item reveal">
+              <span class="gt-node" aria-hidden="true"></span>
+              <div class="glass-card gt-card tilt-card">
+                <div class="card-spotlight" aria-hidden="true"></div>
+                <div class="gt-head">
+                  <div>
+                    <span class="mono accent-txt">PROFESSIONAL EXPERIENCE · 1 YEAR</span>
+                    <h3>UI/UX Designer</h3>
+                    <p class="gt-sub">Techlearn Solution Pvt. Ltd. · Mohali, Punjab</p>
+                  </div>
+                  <span class="glow-badge mono">1 YR</span>
+                </div>
+                <ul class="gt-list">
+                  <li>Designed <strong>15+ mobile and web interfaces</strong>, achieving a <strong>95% client satisfaction rate</strong>.</li>
+                  <li>Conducted user research, competitive analysis, and usability testing to validate design decisions.</li>
+                  <li>Created wireframes, prototypes, and design systems, <strong>reducing development time by 30%</strong>.</li>
+                  <li>Collaborated with developers to ensure design implementation fidelity through detailed specifications.</li>
+                </ul>
+              </div>
+            </article>
+
+            <article class="gt-item reveal" style="--delay: 80ms">
+              <span class="gt-node" aria-hidden="true"></span>
+              <div class="glass-card gt-card tilt-card">
+                <div class="card-spotlight" aria-hidden="true"></div>
+                <div class="gt-head">
+                  <div>
+                    <span class="mono accent-txt">EDUCATION · 2022 – 2026</span>
+                    <h3>Punjab Technical University</h3>
+                    <p class="gt-sub">Bachelor of Technology in Computer Science</p>
+                  </div>
+                  <span class="glow-badge mono">COMPUTER SCIENCE</span>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SKILLS & TOOLKIT ==================== -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="sec-head reveal">
+          <div>
+            <span class="kicker mono">// SERVICE-ALIGNED STACK</span>
+            <h2 class="sec-title">Skills &amp; <span class="grad-txt">Toolkit</span></h2>
+          </div>
+          <p class="sec-sub">Tools and skills mapped directly across every service — design, development, SEO, marketing, and graphics.</p>
+        </div>
+
+        <div class="skills-grid">
+          <!-- Toolkit 1: UI/UX & Graphics Tools -->
+          <div class="glass-card sk-card tilt-card reveal">
+            <div class="card-spotlight" aria-hidden="true"></div>
+            <span class="mono sk-kicker">UI/UX &amp; GRAPHICS TOOLS</span>
+            <div class="tools-grid">
+              <!-- Figma -->
+              <div class="tool-item">
+                <span class="tool-logo tool-logo--dark" aria-hidden="true">
+                  <svg viewBox="0 0 38 57" width="18" height="26">
+                    <path fill="#1ABCFE" d="M19 28.5A9.5 9.5 0 1 1 28.5 19 9.5 9.5 0 0 1 19 28.5z"/>
+                    <path fill="#0ACF83" d="M9.5 47.5A9.5 9.5 0 0 1 19 38v9.5a9.5 9.5 0 0 1-9.5 0z"/>
+                    <path fill="#FF7262" d="M19 0v19h9.5a9.5 9.5 0 1 0 0-19z"/>
+                    <path fill="#F24E1E" d="M0 9.5A9.5 9.5 0 0 0 9.5 19H19V0H9.5A9.5 9.5 0 0 0 0 9.5z"/>
+                    <path fill="#A259FF" d="M0 28.5A9.5 9.5 0 0 0 9.5 38H19V19H9.5A9.5 9.5 0 0 0 0 28.5z"/>
+                  </svg>
+                </span>
+                <span>Figma</span>
+              </div>
+
+              <!-- Adobe XD -->
+              <div class="tool-item">
+                <span class="tool-logo" aria-hidden="true">
+                  <svg viewBox="0 0 40 40" width="34" height="34">
+                    <rect width="40" height="40" rx="9" fill="#470137"/>
+                    <rect x="1.5" y="1.5" width="37" height="37" rx="7.5" fill="none" stroke="#FF61F6" stroke-width="1.5" stroke-opacity="0.6"/>
+                    <text x="20" y="26" text-anchor="middle" fill="#FF61F6" font-family="Plus Jakarta Sans, sans-serif" font-weight="800" font-size="16">Xd</text>
+                  </svg>
+                </span>
+                <span>Adobe XD</span>
+              </div>
+
+              <!-- Adobe Illustrator -->
+              <div class="tool-item">
+                <span class="tool-logo" aria-hidden="true">
+                  <svg viewBox="0 0 40 40" width="34" height="34">
+                    <rect width="40" height="40" rx="9" fill="#330000"/>
+                    <rect x="1.5" y="1.5" width="37" height="37" rx="7.5" fill="none" stroke="#FF9A00" stroke-width="1.5" stroke-opacity="0.6"/>
+                    <text x="20" y="26" text-anchor="middle" fill="#FF9A00" font-family="Plus Jakarta Sans, sans-serif" font-weight="800" font-size="16">Ai</text>
+                  </svg>
+                </span>
+                <span>Illustrator</span>
+              </div>
+
+              <!-- Adobe Photoshop -->
+              <div class="tool-item">
+                <span class="tool-logo" aria-hidden="true">
+                  <svg viewBox="0 0 40 40" width="34" height="34">
+                    <rect width="40" height="40" rx="9" fill="#001E36"/>
+                    <rect x="1.5" y="1.5" width="37" height="37" rx="7.5" fill="none" stroke="#31A8FF" stroke-width="1.5" stroke-opacity="0.6"/>
+                    <text x="20" y="26" text-anchor="middle" fill="#31A8FF" font-family="Plus Jakarta Sans, sans-serif" font-weight="800" font-size="16">Ps</text>
+                  </svg>
+                </span>
+                <span>Photoshop</span>
+              </div>
+
+              <!-- FigJam -->
+              <div class="tool-item">
+                <span class="tool-logo" aria-hidden="true">
+                  <svg viewBox="0 0 40 40" width="34" height="34">
+                    <rect width="40" height="40" rx="9" fill="#A259FF"/>
+                    <path d="M12 24c0-4 3-8 8-8s8 4 8 8-3.5 6-8 6-8-2-8-6z" fill="#FFFFFF" fill-opacity="0.95"/>
+                    <circle cx="17" cy="22" r="2" fill="#A259FF"/>
+                    <circle cx="23" cy="22" r="2" fill="#A259FF"/>
+                    <path d="M20 11l2.5 5h-5L20 11z" fill="#0ACF83"/>
+                    <path d="M17 25.5c1 1.2 5 1.2 6 0" fill="none" stroke="#A259FF" stroke-width="1.6" stroke-linecap="round"/>
+                  </svg>
+                </span>
+                <span>FigJam</span>
+              </div>
+
+              <!-- Canva -->
+              <div class="tool-item">
+                <span class="tool-logo" aria-hidden="true">
+                  <svg viewBox="0 0 40 40" width="34" height="34">
+                    <defs>
+                      <linearGradient id="canvaGrad" x1="0" y1="0" x2="1" y2="1">
+                        <stop offset="0%" stop-color="#00C4CC"/>
+                        <stop offset="55%" stop-color="#2D7FF9"/>
+                        <stop offset="100%" stop-color="#7D2AE8"/>
+                      </linearGradient>
+                    </defs>
+                    <circle cx="20" cy="20" r="19" fill="url(#canvaGrad)"/>
+                    <text x="20" y="25.5" text-anchor="middle" fill="#FFFFFF" font-family="Instrument Serif, Georgia, serif" font-style="italic" font-size="22">C</text>
+                  </svg>
+                </span>
+                <span>Canva</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Toolkit 2: Dev, SEO & Marketing Tools -->
+          <div class="glass-card sk-card tilt-card reveal" style="--delay: 70ms">
+            <div class="card-spotlight" aria-hidden="true"></div>
+            <span class="mono sk-kicker">DEV, SEO &amp; MARKETING TOOLS</span>
+            <div class="tools-grid">
+              <!-- HTML5 -->
+              <div class="tool-item tool-item--teal">
+                <span class="tool-logo tool-logo--dark" aria-hidden="true">
+                  <svg viewBox="0 0 32 32" width="26" height="26">
+                    <path fill="#E34F26" d="M5.5 3h21l-1.9 21.6L16 27l-8.6-2.4L5.5 3z"/>
+                    <path fill="#EF652A" d="M16 4.8v20.3l6.9-1.9L24.5 4.8H16z"/>
+                    <path fill="#FFFFFF" d="M16 12.2h-4.1l-.3-3.1H16V6H8.3l.8 9.2H16v-3zm0 8l-3.4-.9-.2-2.4H9.4l.4 4.7 6.2 1.7v-3.1z"/>
+                    <path fill="#EBEBEB" d="M16 12.2v3h3.7l-.4 4.1-3.3.9v3.1l6.2-1.7.8-9.4H16zm0-6.2v3.1h7.4l.3-3.1H16z"/>
+                  </svg>
+                </span>
+                <span>HTML5</span>
+              </div>
+
+              <!-- CSS3 -->
+              <div class="tool-item tool-item--teal">
+                <span class="tool-logo tool-logo--dark" aria-hidden="true">
+                  <svg viewBox="0 0 32 32" width="26" height="26">
+                    <path fill="#1572B6" d="M5.5 3h21l-1.9 21.6L16 27l-8.6-2.4L5.5 3z"/>
+                    <path fill="#33A9DC" d="M16 4.8v20.3l6.9-1.9L24.5 4.8H16z"/>
+                    <path fill="#FFFFFF" d="M16 12.2H9.6l.3 3H16v-3zm-6.7-3.1H16V6H9l.3 3.1zm6.7 11.1l-3.4-.9-.2-2.4H9.4l.4 4.7 6.2 1.7v-3.1z"/>
+                    <path fill="#EBEBEB" d="M16 12.2v3h3.7l-.4 4.1-3.3.9v3.1l6.2-1.7.8-9.4H16zm0-6.2v3.1h7.4l.3-3.1H16z"/>
+                  </svg>
+                </span>
+                <span>CSS3</span>
+              </div>
+
+              <!-- JavaScript -->
+              <div class="tool-item tool-item--teal">
+                <span class="tool-logo" aria-hidden="true">
+                  <svg viewBox="0 0 40 40" width="34" height="34">
+                    <rect width="40" height="40" rx="8" fill="#F7DF1E"/>
+                    <text x="33" y="33" text-anchor="end" fill="#111111" font-family="Plus Jakarta Sans, sans-serif" font-weight="800" font-size="18">JS</text>
+                  </svg>
+                </span>
+                <span>JavaScript</span>
+              </div>
+
+              <!-- Google Analytics -->
+              <div class="tool-item tool-item--teal">
+                <span class="tool-logo tool-logo--dark" aria-hidden="true">
+                  <svg viewBox="0 0 36 36" width="24" height="24">
+                    <rect x="24" y="4" width="7" height="28" rx="3.5" fill="#F9AB00"/>
+                    <rect x="14.5" y="14" width="7" height="18" rx="3.5" fill="#E37400"/>
+                    <circle cx="8" cy="28.5" r="3.5" fill="#E37400"/>
+                  </svg>
+                </span>
+                <span>Analytics</span>
+              </div>
+
+              <!-- Google Search Console -->
+              <div class="tool-item tool-item--teal">
+                <span class="tool-logo tool-logo--dark" aria-hidden="true">
+                  <svg viewBox="0 0 36 36" width="24" height="24">
+                    <rect x="3" y="6" width="30" height="22" rx="4" fill="#1E293B" stroke="#4285F4" stroke-width="2"/>
+                    <path d="M9 22l5-5 4 3 8-8" fill="none" stroke="#34A853" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+                    <circle cx="26" cy="12" r="2.2" fill="#FBBC05"/>
+                    <circle cx="14" cy="17" r="2" fill="#4285F4"/>
+                  </svg>
+                </span>
+                <span>Search Console</span>
+              </div>
+
+              <!-- VS Code -->
+              <div class="tool-item tool-item--teal">
+                <span class="tool-logo tool-logo--dark" aria-hidden="true">
+                  <svg viewBox="0 0 36 36" width="25" height="25">
+                    <path fill="#0065A9" d="M26.5 3.2L10.4 17.9 4.7 13.5 2.5 15l5.4 5-5.4 5 2.2 1.5 5.7-4.4 16.1 14.7 6-2.9V6.1l-6-2.9z"/>
+                    <path fill="#007ACC" d="M26.5 3.2L10.4 17.9l16.1 11.9V3.2z" opacity="0.9"/>
+                    <path fill="#1F9CF0" d="M26.5 3.2v29.6l6-2.9V6.1l-6-2.9z"/>
+                    <path fill="#041020" d="M16.5 18l10-7.5v15L16.5 18z"/>
+                  </svg>
+                </span>
+                <span>VS Code</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Service Skills 1: UI/UX Design -->
+          <div class="glass-card sk-card tilt-card reveal" style="--delay: 110ms">
+            <div class="card-spotlight" aria-hidden="true"></div>
+            <span class="mono sk-kicker">01 · UI/UX DESIGN</span>
+            <div class="chip-grid">
+              <span>User Research</span>
+              <span>Wireframing</span>
+              <span>Prototyping</span>
+              <span>Usability Testing</span>
+              <span>Design Systems</span>
+              <span>Information Architecture</span>
+              <span>User Flows</span>
+              <span>Accessibility (WCAG)</span>
+              <span>Interaction Design</span>
+              <span>Design Handoff</span>
+            </div>
+          </div>
+
+          <!-- Service Skills 2: Web & App Development -->
+          <div class="glass-card sk-card tilt-card reveal" style="--delay: 150ms">
+            <div class="card-spotlight" aria-hidden="true"></div>
+            <span class="mono sk-kicker">02 · WEB &amp; APP DEVELOPMENT</span>
+            <div class="chip-grid">
+              <span>Website Design &amp; Build</span>
+              <span>Mobile App UI &amp; Dev</span>
+              <span>Responsive Layouts</span>
+              <span>Mobile-First Design</span>
+              <span>Landing Pages</span>
+              <span>Component Libraries</span>
+              <span>Fast Loading Speed</span>
+              <span>Cross-Device Testing</span>
+            </div>
+          </div>
+
+          <!-- Service Skills 3: SEO & Digital Marketing -->
+          <div class="glass-card sk-card tilt-card reveal" style="--delay: 190ms">
+            <div class="card-spotlight" aria-hidden="true"></div>
+            <span class="mono sk-kicker">03 · SEO &amp; DIGITAL MARKETING</span>
+            <div class="chip-grid">
+              <span>On-Page SEO</span>
+              <span>SEO-Friendly Architecture</span>
+              <span>Keyword Strategy</span>
+              <span>Google Analytics</span>
+              <span>Conversion Optimization</span>
+              <span>Content Strategy</span>
+              <span>Social Media Marketing</span>
+              <span>Lead Generation</span>
+            </div>
+          </div>
+
+          <!-- Service Skills 4: Graphics Design & Branding -->
+          <div class="glass-card sk-card tilt-card reveal" style="--delay: 230ms">
+            <div class="card-spotlight" aria-hidden="true"></div>
+            <span class="mono sk-kicker">04 · GRAPHICS DESIGN &amp; BRANDING</span>
+            <div class="chip-grid">
+              <span>Social Media Design</span>
+              <span>Posters &amp; Banners</span>
+              <span>Brand Visuals</span>
+              <span>Vector Illustrations</span>
+              <span>Ad Creatives</span>
+              <span>Product Mockups</span>
+              <span>Typography Systems</span>
+              <span>Pitch &amp; Promo Decks</span>
+            </div>
+          </div>
+
+          <!-- Methodologies Strip -->
+          <div class="glass-card sk-card sk-wide tilt-card reveal" style="--delay: 260ms">
+            <div class="card-spotlight" aria-hidden="true"></div>
+            <span class="mono sk-kicker">METHODOLOGIES &amp; WORKFLOW</span>
+            <ul class="meth-inline">
+              <li><span>01</span> Design Thinking</li>
+              <li><span>02</span> Agile / Scrum</li>
+              <li><span>03</span> User-Centered Design</li>
+              <li><span>04</span> Iterative Delivery</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== CLIENT FAQ ACCORDION ==================== -->
+    <section class="section" id="faq">
+      <div class="container">
+        <div class="sec-head reveal">
+          <div>
+            <span class="kicker mono">// FREQUENTLY ASKED</span>
+            <h2 class="sec-title">Quick <span class="grad-txt">Answers</span></h2>
+          </div>
+          <p class="sec-sub">Everything you need to know before starting a freelance project together.</p>
+        </div>
+
+        <div class="faq-list reveal">
+          <div class="faq-item is-open">
+            <button type="button" class="faq-q" aria-expanded="true">
+              <span>How fast can you deliver a website, app, or UI/UX project?</span>
+              <i class="faq-plus" aria-hidden="true">+</i>
+            </button>
+            <div class="faq-a">
+              <p>Simple graphics or landing page designs take around 3–5 days. Complete UI/UX projects, responsive websites, or multi-screen builds typically take 1–3 weeks depending on scope, with regular progress updates on WhatsApp.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-q" aria-expanded="false">
+              <span>How do pricing and payments work?</span>
+              <i class="faq-plus" aria-hidden="true">+</i>
+            </button>
+            <div class="faq-a">
+              <p>Every project gets a transparent custom quote (fixed price, hourly, or monthly retainer). Standard freelance workflow is an upfront kickoff milestone followed by the remaining balance on final approval and delivery.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-q" aria-expanded="false">
+              <span>Will my design work properly on both desktop and mobile phones?</span>
+              <i class="faq-plus" aria-hidden="true">+</i>
+            </button>
+            <div class="faq-a">
+              <p>100% yes. Every website, app UI, and redesign is crafted with a mobile-first responsive approach and checked across desktop, tablet, and mobile screen sizes.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-q" aria-expanded="false">
+              <span>Can I hire you for multiple services together?</span>
+              <i class="faq-plus" aria-hidden="true">+</i>
+            </button>
+            <div class="faq-a">
+              <p>Absolutely! Many clients combine UI/UX Design, Web &amp; App Development, On-Page SEO, Digital Marketing, and Graphics Design so everything stays visually consistent under one point of contact.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-q" aria-expanded="false">
+              <span>Do you offer revisions and post-launch support?</span>
+              <i class="faq-plus" aria-hidden="true">+</i>
+            </button>
+            <div class="faq-a">
+              <p>Yes — iterative revisions are built into every project to make sure you are completely satisfied, and I remain available on WhatsApp or email for smooth post-launch adjustments and ongoing growth.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== DRAMATIC CONTACT STAGE ==================== -->
+    <section class="section section--contact" id="contact">
+      <div class="container">
+        <div class="glass-card contact-card tilt-card reveal">
+          <div class="card-spotlight" aria-hidden="true"></div>
+
+          <div class="contact-left">
+            <div class="contact-id">
+              <span class="ci-avatar">
+                <img src="assets/juned-profile.jpg" alt="Juned Ansari" />
+              </span>
+              <div>
+                <strong>Juned Ansari</strong>
+                <span class="mono emerald-txt"><i class="dot-live"></i> Open to Freelancing &amp; Client Work</span>
+              </div>
+            </div>
+
+            <h2 class="contact-title">Let’s build something <span class="grad-txt">unforgettable.</span></h2>
+            <p class="contact-sub">Actively taking freelance projects for UI/UX Design, Web &amp; App Development, SEO, Digital Marketing, and Graphics Design.</p>
+
+            <div class="direct-cards">
+              <div class="dc-row dc-row--wa">
+                <a href="https://wa.me/916209898026?text=Hi%20Juned%2C%20I%20saw%20your%20portfolio%20and%20want%20to%20discuss%20a%20project." target="_blank" rel="noopener noreferrer">
+                  <small class="mono emerald-txt">WHATSAPP · FASTEST REPLY</small>
+                  <strong>Chat Directly on WhatsApp ↗</strong>
+                </a>
+                <span class="wa-badge mono">LIVE</span>
+              </div>
+              <div class="dc-row">
+                <a href="mailto:ja651961@gmail.com">
+                  <small class="mono">EMAIL</small>
+                  <strong>ja651961@gmail.com</strong>
+                </a>
+                <button type="button" class="copy-chip mono" data-copy="ja651961@gmail.com" data-msg="Email copied!">Copy</button>
+              </div>
+              <div class="dc-row">
+                <a href="tel:+916206285371">
+                  <small class="mono">PHONE</small>
+                  <strong>Tap to Call Directly ↗</strong>
+                </a>
+                <a href="tel:+916206285371" class="copy-chip mono">Call</a>
+              </div>
+              <div class="dc-row">
+                <!-- Replace href with your exact LinkedIn profile URL -->
+                <a href="https://www.linkedin.com/in/juned-ansari-80492025a?lipi=urn%3Ali%3Apage%3Ad_flagship3_messaging_conversation_detail%3B3MThgpM7RbaIOlW8aI757g%3D%3D/" target="_blank" rel="noopener noreferrer">
+                  <small class="mono">LINKEDIN</small>
+                  <strong>Connect on LinkedIn Profile ↗</strong>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <form class="contact-form" id="contactForm" novalidate>
+            <div class="cf-row">
+              <label>
+                <span class="mono">NAME</span>
+                <input type="text" id="cName" placeholder="Your name" required />
+              </label>
+              <label>
+                <span class="mono">EMAIL</span>
+                <input type="email" id="cEmail" placeholder="you@company.com" required />
+              </label>
+            </div>
+
+            <div class="cf-topics">
+              <span class="mono topic-lbl">INQUIRY TYPE</span>
+              <div class="topic-pills">
+                <button type="button" class="tp is-active" data-topic="UI/UX Design">UI/UX Design</button>
+                <button type="button" class="tp" data-topic="Web & App Dev">Web &amp; App Dev</button>
+                <button type="button" class="tp" data-topic="SEO">SEO</button>
+                <button type="button" class="tp" data-topic="Digital Marketing">Digital Marketing</button>
+                <button type="button" class="tp" data-topic="Graphics Design">Graphics Design</button>
+                <button type="button" class="tp" data-topic="Full-time Role">Full-time Role</button>
+              </div>
+            </div>
+
+            <label>
+              <span class="mono">MESSAGE</span>
+              <textarea id="cMsg" rows="4" placeholder="Tell me about your product, role, or timeline..." required></textarea>
+            </label>
+
+            <div class="cf-submit-row">
+              <button type="button" class="btn-wa shimmer" id="sendWaBtn">
+                <svg viewBox="0 0 24 24" width="17" height="17" fill="currentColor" aria-hidden="true"><path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38c1.45.79 3.08 1.21 4.79 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.816 9.816 0 0 0 12.04 2zm0 18.17c-1.48 0-2.93-.4-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.264 8.264 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.82 2.42a8.183 8.183 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.23 8.23zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.12-.17.25-.64.81-.78.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.12-.14.17-.25.25-.41.08-.17.04-.31-.02-.43s-.56-1.34-.76-1.84c-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.23.25-.87.85-.87 2.07 0 1.22.89 2.4 1.01 2.57.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.06-.1-.23-.17-.47-.29z"/></svg>
+                Send on WhatsApp
+              </button>
+              <button type="submit" class="btn-glow shimmer">
+                Send via Email ↗
+              </button>
+            </div>
+            <p class="form-msg mono" id="formMsg" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+
+        <footer class="footer mono">
+          <span>© <span id="yearNow">2026</span> JUNED ANSARI</span>
+          <span>MOHALI, INDIA · <span id="liveIst">--:--</span> IST</span>
+          <span>UI/UX · WEB &amp; APP DEV · SEO · MARKETING · GRAPHICS</span>
+          <a href="#hero">BACK TO TOP ↑</a>
+        </footer>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== CASE STUDY MODAL ==================== -->
+  <div class="modal" id="caseModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="mTitle">
+    <div class="modal-bg" data-close-modal></div>
+    <div class="modal-panel">
+      <div class="modal-head">
+        <span class="mono accent-txt" id="mMeta">01 · 2025</span>
+        <button type="button" class="mm-close" data-close-modal aria-label="Close modal">✕</button>
+      </div>
+      <div class="modal-body" id="mBody">
+        <h2 id="mTitle">Food Delivery App UI</h2>
+        <p class="m-lead" id="mLead"></p>
+        <div class="m-img"><img id="mImg" src="assets/food-delivery-ui.jpg" alt="" /></div>
+        <div class="m-metrics" id="mMetrics"></div>
+
+        <div class="m-lift" id="mLift" hidden>
+          <div class="ml-head mono">
+            <span>USABILITY TASK COMPLETION</span>
+            <span class="emerald-txt">65% → 92% (+27%)</span>
+          </div>
+          <div class="ml-row">
+            <span>Before</span>
+            <div class="ml-track"><div class="ml-fill ml-fill--dim" data-w="65%"></div></div>
+            <span class="mono">65%</span>
+          </div>
+          <div class="ml-row">
+            <span>After 5 Rounds</span>
+            <div class="ml-track"><div class="ml-fill ml-fill--em" data-w="92%"></div></div>
+            <span class="mono">92%</span>
+          </div>
+        </div>
+
+        <ul class="m-list" id="mList"></ul>
+
+        <div class="m-foot">
+          <button type="button" class="btn-glass" id="mNextBtn">Next Project →</button>
+          <a href="#contact" class="btn-glow shimmer" data-close-modal>Build Something Similar ↗</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Floating Direct Call & WhatsApp Action Buttons -->
+  <div class="float-stack" aria-label="Quick contact actions">
+    <a href="tel:+916206285371" class="fab-btn call-float" aria-label="Call directly">
+      <span class="fab-pulse call-pulse" aria-hidden="true"></span>
+      <svg viewBox="0 0 24 24" width="23" height="23" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+      <span class="fab-tip call-tip mono">Call Me</span>
+    </a>
+    <a href="https://wa.me/916209898026?text=Hi%20Juned%2C%20I%20saw%20your%20portfolio%20and%20want%20to%20discuss%20a%20project." target="_blank" rel="noopener noreferrer" class="fab-btn wa-float" aria-label="Chat directly on WhatsApp">
+      <span class="fab-pulse wa-pulse" aria-hidden="true"></span>
+      <svg viewBox="0 0 24 24" width="25" height="25" fill="currentColor" aria-hidden="true"><path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38c1.45.79 3.08 1.21 4.79 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.816 9.816 0 0 0 12.04 2zm0 18.17c-1.48 0-2.93-.4-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.264 8.264 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.82 2.42a8.183 8.183 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.23 8.23zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.12-.17.25-.64.81-.78.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.12-.14.17-.25.25-.41.08-.17.04-.31-.02-.43s-.56-1.34-.76-1.84c-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.23.25-.87.85-.87 2.07 0 1.22.89 2.4 1.01 2.57.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.06-.1-.23-.17-.47-.29z"/></svg>
+      <span class="fab-tip wa-tip mono">WhatsApp Me</span>
+    </a>
+  </div>
+
+  <!-- Toast -->
+  <div class="toast mono" id="toast" role="status" aria-live="polite">
+    <span class="emerald-txt">✓</span>
+    <span id="toastText">Copied!</span>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
